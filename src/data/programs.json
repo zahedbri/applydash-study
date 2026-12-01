@@ -1,0 +1,2882 @@
+[
+  {
+    "region": "Shanghai",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "Aquaculture",
+          "Life Sciences (Aquatic biology)",
+          "Food Science and Engineering",
+          "International Economics and Trade",
+          "Mechanical Technology Manufacturing and Automation",
+          "International Politics",
+          "Business Administration",
+          "Economy and Finance",
+          "International Economy and Trade",
+          "Radio and Television Director",
+          "Teaching Chinese to Speakers of Other Languages",
+          "Business Chinese",
+          "Marketing",
+          "Software engineering",
+          "Automation",
+          "Finance",
+          "Business Management",
+          "Accounting",
+          "MBBS"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Business",
+          "Engineering",
+          "Medical",
+          "Science"
+        ],
+        "intake": [
+          "March",
+          "September"
+        ],
+        "duration": [
+          "4",
+          "4 years"
+        ],
+        "language": [
+          "Chinese",
+          "Chinese/English",
+          "English"
+        ],
+        "tuition": [
+          "First Year BRE price：12320  (original price：20000/year)",
+          "BRE price：15000/year (orginal price：21500)"
+        ],
+        "scholarship": [
+          "Shanghai government scholarship SHOU presidential scholarship Range from tuition waiver+stipend+medical insurance",
+          "A:Free of tuition",
+          "A：free tuition, free insurance B：Tuition fee reduction Arts：6250/semester Sciences：9000/semester"
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": [
+          "Scholarship Coverage 45%",
+          "Scholarship Coverage 30%"
+        ]
+      },
+      {
+        "degree": "Master",
+        "majors": [
+          "Biology (Aquatic Biology)",
+          "Aquaculture",
+          "Fishery Economics and Management",
+          "Fishing Science",
+          "Fishery Resources",
+          "Marine Science",
+          "Food Science and Engineering",
+          "Legal Theory",
+          "International Law",
+          "Economic Law",
+          "Environment and Resources Protection Law",
+          "International Politics and International Rules of Law",
+          "International Business(2 years)",
+          "Earth physics",
+          "Oceanic Science",
+          "Business Managment"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Business",
+          "Engineering",
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "3 years"
+        ],
+        "language": [
+          "Chinese",
+          "English"
+        ],
+        "tuition": [
+          "31000/year",
+          "23000/year"
+        ],
+        "scholarship": [
+          "Shanghai government scholarship SHOU presidential scholarship Range from tuition waiver+stipend+medical insurance",
+          "A:Free of tuition"
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": [
+          "Scholarship Coverage 31%"
+        ]
+      },
+      {
+        "degree": "PhD",
+        "majors": [
+          "Exploitation and creation of aquatic germplasm resources",
+          "Aquatic animal nutrition and regulation",
+          "New technology of green and efficient aquaculture of aquatic products",
+          "Physiology and Medicine of aquatic animals",
+          "Aquatic biodiversity assessment and conservation",
+          "Mechanisms of aquatic biodiversity generation",
+          "Polar Marine ecosystems",
+          "Fisheries ecology",
+          "Aquatic product processing and storage",
+          "International Economics and Fisheries Economics",
+          "Food Science and Engineering",
+          "Earth physics",
+          "Oceanic Science"
+        ],
+        "streams": [
+          "Business",
+          "Engineering",
+          "Medical",
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "3 years"
+        ],
+        "language": [
+          "English"
+        ],
+        "tuition": [
+          "31000/year"
+        ],
+        "scholarship": [
+          "Shanghai government scholarship SHOU presidential scholarship Range from tuition waiver+stipend+medical insurance"
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "Chinese Language",
+        "majors": [
+          "Chinese language"
+        ],
+        "streams": [
+          "Arts & Media"
+        ],
+        "intake": [
+          "March",
+          "March & September",
+          "September"
+        ],
+        "duration": [
+          "0.5 year",
+          "1 year"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [
+          "7400/semester （Online：6000/semester）",
+          "BRE price：5000 (orginal price：8000)"
+        ],
+        "scholarship": [],
+        "appFee": [
+          "400"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "Preparatory",
+        "majors": [
+          "Aquaculture",
+          "Biological Sciences",
+          "Marine Fisheries Science and Technology",
+          "Marine Sciences",
+          "Marine Resources and Environment"
+        ],
+        "streams": [
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "1 year"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [],
+        "scholarship": [
+          "Shanghai government scholarship SHOU presidential scholarship Range from tuition waiver+stipend+medical insurance"
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "Non-degree",
+        "majors": [
+          "Preparatory"
+        ],
+        "streams": [
+          "Other"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [],
+        "scholarship": [],
+        "appFee": [],
+        "notes": []
+      }
+    ],
+    "programCount": 6,
+    "majorCount": 55
+  },
+  {
+    "region": "Nanjing",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "Electronic Information Engineering",
+          "Computer Science and Technology",
+          "International Economics and Trade",
+          "Artificial Intelligence",
+          "Pharmacy",
+          "Clinical pharmacy",
+          "International Economic and Trade",
+          "MBBS"
+        ],
+        "streams": [
+          "Business",
+          "Engineering",
+          "Medical"
+        ],
+        "intake": [
+          "March",
+          "September"
+        ],
+        "duration": [
+          "4 years",
+          "5 years"
+        ],
+        "language": [
+          "Chinese/English"
+        ],
+        "tuition": [
+          "15000/year",
+          "19000/year-25000/year"
+        ],
+        "scholarship": [
+          "1st class scholarship: tuition waiver2nd class scholarship: 50%% tuition waiver",
+          "A：20000 B：10000"
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": [
+          "Scholarship Coverage 80%",
+          "Scholarship Coverage 100%"
+        ]
+      },
+      {
+        "degree": "Master",
+        "majors": [
+          "Meteorology",
+          "Applied Meteorology",
+          "Environmental Science and Engineering",
+          "Computer Science and Technology",
+          "Finance",
+          "Business Administration",
+          "Biology",
+          "Biomedical Engineering",
+          "Chemistry",
+          "Marine Pharmacy",
+          "Medicinal Chemistry",
+          "Microbiological and Biochemical Pharmacy",
+          "Pharmaceutical Analysis",
+          "Pharmacokinetics",
+          "Pharmacognosy",
+          "Pharmacology",
+          "Clinical Pharmacy",
+          "Medicinal Chemistry of Natural Products",
+          "Pharmaceutical Engineering"
+        ],
+        "streams": [
+          "Business",
+          "Engineering",
+          "Medical",
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "3 years"
+        ],
+        "language": [
+          "Chinese/English",
+          "English"
+        ],
+        "tuition": [
+          "20000/year",
+          "32000/year"
+        ],
+        "scholarship": [
+          "1st class scholarship: tuition & accommodation fee waiver2nd class scholarship: tuition waiver",
+          "25000（Tuition fee reduced directly）+10000(scholarship will be send after registraion)"
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": [
+          "Scholarship Coverage 80%",
+          "Scholarship Coverage 100%"
+        ]
+      },
+      {
+        "degree": "PhD",
+        "majors": [
+          "Medicinal Chemistry",
+          "Microbiological and Biochemical Pharmacy",
+          "Pharmaceutical Analysis",
+          "Pharmaceutics",
+          "Pharmacognosy",
+          "Pharmacology",
+          "Medicinal Chemistry of Natural Products",
+          "Pharmaceutical Engineering",
+          "Pharmacokinetics"
+        ],
+        "streams": [
+          "Engineering",
+          "Medical",
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "4 years"
+        ],
+        "language": [
+          "English"
+        ],
+        "tuition": [
+          "36000/year"
+        ],
+        "scholarship": [
+          "30000（Tuition fee reduced directly）+10000(scholarship will be send after registraion)"
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": [
+          "Scholarship Coverage 100%"
+        ]
+      },
+      {
+        "degree": "Chinese Language",
+        "majors": [
+          "Chinese language"
+        ],
+        "streams": [
+          "Arts & Media"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "1 year"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [
+          "14000/year"
+        ],
+        "scholarship": [
+          "scholarship 5000 (scholarship will be send as cash after registration, student need to pay full amount of tuiion first)"
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": [
+          "Scholarship Coverage 100%"
+        ]
+      },
+      {
+        "degree": "Preparatory",
+        "majors": [
+          "Short-term language courses or Chinese studies programs"
+        ],
+        "streams": [
+          "Arts & Media"
+        ],
+        "intake": [
+          "March"
+        ],
+        "duration": [
+          "0.5 year"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [
+          "7500"
+        ],
+        "scholarship": [],
+        "appFee": [
+          "500"
+        ],
+        "notes": [
+          "Online tuition free"
+        ]
+      }
+    ],
+    "programCount": 5,
+    "majorCount": 38
+  },
+  {
+    "region": "Hangzhou",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "Information and Computing Science",
+          "Applied Physics",
+          "Digital Media Technology",
+          "Video Science and Engineering",
+          "Communication Engineering",
+          "Robotics Engineering",
+          "Computer Science and Technology",
+          "Civil Engineering",
+          "International Economics and Trade",
+          "Vehicle Engineering",
+          "Data Science and Big Data Technology",
+          "International Business",
+          "Hotel Management",
+          "Accounting",
+          "Economic Statistics (Business Data Management)",
+          "Economic Statistics (Financial Statistics)",
+          "Finance",
+          "E-Commerce",
+          "Logistics Management",
+          "Business English",
+          "Tourism Management",
+          "Financial Management",
+          "Auditing",
+          "Applied Statistics"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Business",
+          "Engineering",
+          "Medical",
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "4",
+          "4 years"
+        ],
+        "language": [
+          "Chinese",
+          "English"
+        ],
+        "tuition": [
+          "16000/year ~18000/year",
+          "18000/year"
+        ],
+        "scholarship": [
+          "A: Free of tuition B: 70% tuition free C: 50% tuition free",
+          "Province: 20000/year School：A: Free of tuition B: Reduce 70% of tuition C: Reduce 40% of tuition",
+          "Scholarship for new students: 100%/70%/40% tuition waiver"
+        ],
+        "appFee": [
+          "300"
+        ],
+        "notes": [
+          "Scholarship Coverage 80%"
+        ]
+      },
+      {
+        "degree": "Master",
+        "majors": [
+          "Civil engineering",
+          "Mechanical engineering",
+          "Mathematics",
+          "Physics",
+          "Applied Statistics",
+          "Chemical Engineering and Technology",
+          "Civil engineering (engineering simulation calculation and statistical direction)",
+          "Mechanical engineering (advanced manufacturing and information technology)",
+          "Mechanical Engineering (Intelligent Manufacturing and Control Engineering)",
+          "Entrepreneurship Management",
+          "Business Administration",
+          "Tourism Management",
+          "Statistics",
+          "Financial Statistics",
+          "Risk Management and Actuarial Insurance",
+          "International Trade",
+          "Finance",
+          "Computer Science and Technology (Business Big Data Technology)",
+          "Computer Science and Technology",
+          "Management Science and Engineering",
+          "Logistics Engineering and Management",
+          "International Law",
+          "Foreign Languages and Applied Linguistics",
+          "Food Science and Engineering"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Business",
+          "Engineering",
+          "Medical",
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "2.5-3 years",
+          "3 years"
+        ],
+        "language": [
+          "Chinese",
+          "Chinese/English",
+          "English"
+        ],
+        "tuition": [
+          "25000/year",
+          "25000-28000/year"
+        ],
+        "scholarship": [
+          "A: Free of tuition B: 70% tuition free C: 50% tuition free",
+          "Province：30000/年 School: A:Free of tuition and accomodation fee with 1700/ month B:Free of tuition and accomodation fee",
+          "Scholarship for new students: 100%/70%/40% tuition waiver"
+        ],
+        "appFee": [
+          "300"
+        ],
+        "notes": [
+          "Scholarship Coverage 80%"
+        ]
+      },
+      {
+        "degree": "PhD",
+        "majors": [
+          "Business Administration",
+          "Accounting",
+          "Financial Statistics",
+          "Risk Management and Insurance Actuarial",
+          "Finance",
+          "Food Science and Engineering",
+          "Environmental Assessment and Green Statistics",
+          "Big Data Statistics",
+          "International Law",
+          "Land and Resources Statistics",
+          "Market Supervision and Management",
+          "Foreign Languages and Applied Linguistics",
+          "Marxist Jurisprudence",
+          "Tourism Management",
+          "Statistics (Economics)",
+          "Statistics (Science)",
+          "Foreign Languages and Literature",
+          "Mechanical Engineering",
+          "Computer Science and Technology",
+          "Civil Engineering",
+          "Pharmacy",
+          "Environmental Science and Engineering",
+          "Machinery",
+          "Power Engineering and Engineering Thermal Physics"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Business",
+          "Engineering",
+          "Medical",
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "3 years",
+          "Professional 2years Academic 3 years"
+        ],
+        "language": [
+          "Chinese",
+          "English"
+        ],
+        "tuition": [
+          "30000-33000/year",
+          "27,800 / /year"
+        ],
+        "scholarship": [
+          "Province：30000/年 School: A:Free of tuition and accomodation fee with 2000/ month B:Free of tuition and accomodation fee",
+          "New International Students Scholarship 3,500 ~ 30,000 / Year"
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "Chinese Language",
+        "majors": [
+          "Chinese language"
+        ],
+        "streams": [
+          "Arts & Media"
+        ],
+        "intake": [
+          "March & September",
+          "September"
+        ],
+        "duration": [
+          "0.5-2years",
+          "1-4 years"
+        ],
+        "language": [
+          "Chinese",
+          "Chinese/English"
+        ],
+        "tuition": [
+          "6500",
+          "14000/year"
+        ],
+        "scholarship": [
+          "A: 4000 B: 3000 C: 2000",
+          "Scholarship for new students: 100%/70%/40% tuition waiver"
+        ],
+        "appFee": [
+          "300"
+        ],
+        "notes": []
+      }
+    ],
+    "programCount": 4,
+    "majorCount": 73
+  },
+  {
+    "region": "Dalian",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "Machine Design & Manufacturing and Automation",
+          "Civil Engineering",
+          "Chemical Engineering and Technology"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Engineering"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "4"
+        ],
+        "language": [
+          "English"
+        ],
+        "tuition": [
+          "25,500//year"
+        ],
+        "scholarship": [
+          "国际学生校长奖学金 一等：免学费，免住宿，1200CNY/月 二等：免学费"
+        ],
+        "appFee": [
+          "800"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "Master",
+        "majors": [
+          "Chemical Engineering",
+          "Chemical Technology",
+          "Applied Chemistry",
+          "Medicinal Engineering",
+          "Biology",
+          "Biochemical Engineering",
+          "Environmental Science and Engineering",
+          "Computer Science and Technology",
+          "Software Engineering",
+          "Materials Science and Chemical Engineering",
+          "Polymer Chemistry and Physics",
+          "Pharmaceutical Science",
+          "Polymer Materials",
+          "Chemical Process Equipment",
+          "Safety Science and Engineering",
+          "Biological Engineering",
+          "Electrical Engineering",
+          "Information and Communication Engineering",
+          "Systems Engineering",
+          "Management Science and Engineering",
+          "Accounting",
+          "Enterprise Management",
+          "Investment",
+          "Finance"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Business",
+          "Engineering",
+          "Medical",
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "3"
+        ],
+        "language": [
+          "Chinese",
+          "Chinese/English"
+        ],
+        "tuition": [
+          "29,500//year"
+        ],
+        "scholarship": [
+          "国际学生校长奖学金 一等：免学费，免住宿，1500CNY/月 二等：免学费"
+        ],
+        "appFee": [
+          "800"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "PhD",
+        "majors": [
+          "Pharmaceutical Science",
+          "Polymer Materials",
+          "Chemical Process Equipment",
+          "Medicinal Engineering",
+          "Safety Science and Engineering",
+          "Biological Engineering",
+          "Electrical Engineering",
+          "Information and Communication Engineering",
+          "Systems Engineering",
+          "Management Science and Engineering",
+          "Accounting",
+          "Enterprise Management",
+          "Investment",
+          "Finance",
+          "International Trade",
+          "Regional Economics",
+          "Pure Mathematics",
+          "Applied Mathematics",
+          "Financial Mathematics and Actuarial Sciences",
+          "Engineering Mechanics",
+          "Applied and Experimental Mechanics",
+          "Mechanics of Manufacturing Process",
+          "Vehicle Engineering",
+          "Mechanical Manufacture and Automation"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Business",
+          "Engineering",
+          "Medical",
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "3or4"
+        ],
+        "language": [
+          "Chinese",
+          "Chinese/English"
+        ],
+        "tuition": [
+          "31000//year（人文类） 33000//year（理工经管类）"
+        ],
+        "scholarship": [
+          "国际学生校长奖学金 一等：免学费，免住宿，1800CNY/月 二等：免学费"
+        ],
+        "appFee": [
+          "800"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "Chinese Language",
+        "majors": [
+          "Chinese language"
+        ],
+        "streams": [
+          "Arts & Media"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "1"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [
+          "1800/周 2200/两周 2600/三周 3000/四周 5000/两月 7000/三月 8500/学期 16000/学/year 19,500//year",
+          "19,500//year"
+        ],
+        "scholarship": [
+          "国际学生校长奖学金 一等：免学费，免住宿，1200CNY/月 二等：免学费"
+        ],
+        "appFee": [
+          "800"
+        ],
+        "notes": []
+      }
+    ],
+    "programCount": 4,
+    "majorCount": 52
+  },
+  {
+    "region": "Qinhuangdao",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "English Autumn",
+          "Mechanical Design",
+          "Manufacturing and Automation Autumn Product Design"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Engineering"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "4 years"
+        ],
+        "language": [
+          "English"
+        ],
+        "tuition": [
+          "15700/year"
+        ],
+        "scholarship": [
+          "16000元（HSK5 or grades above 75）"
+        ],
+        "appFee": [
+          "600"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "Master",
+        "majors": [
+          "Materials engineering",
+          "Design (Product Design",
+          "Industrial Design direction",
+          "Environmental Design",
+          "Visual Communication Design)",
+          "Music and Dance",
+          "Mechanical Engineering",
+          "Electrical Engineering",
+          "Master of Arts",
+          "Industrial Design Engineering",
+          "Physics",
+          "Civil Engineering",
+          "English Language and Literature",
+          "Foreign Linguistics and Applied Linguistics",
+          "Business Administration",
+          "Control Science and Engineering",
+          "Instruments Science and Technology",
+          "Material Physics and Chemistry",
+          "Material Science"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Business",
+          "Engineering",
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "3 years"
+        ],
+        "language": [
+          "English"
+        ],
+        "tuition": [
+          "24800/year"
+        ],
+        "scholarship": [
+          "Free of tuition and accomodation fee with stipend of 1000/month（grades above 80）"
+        ],
+        "appFee": [
+          "800"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "PhD",
+        "majors": [
+          "Mechanical Engineering",
+          "Material Science",
+          "Physics",
+          "Business Administration",
+          "Management Science and Engineering",
+          "Electrical Engineering",
+          "Control Science and Engineering",
+          "Instruments Science and Technology",
+          "Material Physics and Chemistry"
+        ],
+        "streams": [
+          "Business",
+          "Engineering",
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "4 years"
+        ],
+        "language": [
+          "English"
+        ],
+        "tuition": [
+          "28100/year"
+        ],
+        "scholarship": [
+          "Free of tuition and accomodation fee with stipend of 2000/month（grades above 80）"
+        ],
+        "appFee": [
+          "800"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "Chinese Language",
+        "majors": [
+          "Chinese language"
+        ],
+        "streams": [
+          "Arts & Media"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "0.5/1 year"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [
+          "14000/year"
+        ],
+        "scholarship": [],
+        "appFee": [
+          "400"
+        ],
+        "notes": []
+      }
+    ],
+    "programCount": 4,
+    "majorCount": 32
+  },
+  {
+    "region": "Wuhan",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "建筑学 Architecture（5years）",
+          "土木工程 Civil Engineering",
+          "软件工程 Software engineering",
+          "汉语国际教育 Chinese language",
+          "计算机科学与技术 Computer science and Technology",
+          "国际经济与贸易 International economy and trading",
+          "电气工程与自动化 Electrical engineering and automation",
+          "化学工程与技术 Chemical engineering and Technology",
+          "机械设计制造与自动化 Mechanical Design&Manufacturing and Automation"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Engineering"
+        ],
+        "intake": [
+          "March & September"
+        ],
+        "duration": [
+          "4 years"
+        ],
+        "language": [
+          "Chinese/English"
+        ],
+        "tuition": [
+          "literature：18000/year  Sciences：20000/year"
+        ],
+        "scholarship": [
+          "A:10000 B:5000 C:3000 （Tuition fee reduced directly）"
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": [
+          "Scholarship Coverage 100%"
+        ]
+      },
+      {
+        "degree": "Master",
+        "majors": [
+          "管理学 Management",
+          "应用经济学 Applied economics",
+          "土木工程 Civil Engineering",
+          "计算机科学与技术 Computer science and Technology",
+          "汉语国际教育 Chinese language(中文)",
+          "艺术设计类 Art design(中文)",
+          "机械工程 Mechanical engineering",
+          "电气工程 Electrical engineering",
+          "材料科学与技术 Materials Science and Technology",
+          "轻工业科技与工程 Light Industry Technology and Engineering",
+          "生物技术 Biotechnology"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Business",
+          "Engineering"
+        ],
+        "intake": [
+          "March & September"
+        ],
+        "duration": [
+          "3 years"
+        ],
+        "language": [
+          "Chinese/English"
+        ],
+        "tuition": [
+          "literature：21000/year  Sciences：23000/year  Arts：25000/year"
+        ],
+        "scholarship": [
+          "A:15000 （Tuition fee reduced directly）"
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": [
+          "Scholarship Coverage 100%"
+        ]
+      },
+      {
+        "degree": "PhD",
+        "majors": [
+          "Protein Engineering",
+          "Biomass Chemistry and Engineering",
+          "Fermentation Engineering",
+          "Pulp and Paper Engineering"
+        ],
+        "streams": [
+          "Engineering",
+          "Science"
+        ],
+        "intake": [
+          "March & September"
+        ],
+        "duration": [
+          "3 years"
+        ],
+        "language": [
+          "Chinese/English"
+        ],
+        "tuition": [
+          "35000/year"
+        ],
+        "scholarship": [
+          "Free tuition, free accommodation, living expenses 1000~1500/month"
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": [
+          "Scholarship Coverage 100%"
+        ]
+      },
+      {
+        "degree": "Chinese Language",
+        "majors": [
+          "Chinese language"
+        ],
+        "streams": [
+          "Arts & Media"
+        ],
+        "intake": [
+          "March & September"
+        ],
+        "duration": [
+          "1 year"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [
+          "12000/year"
+        ],
+        "scholarship": [],
+        "appFee": [
+          "400"
+        ],
+        "notes": []
+      }
+    ],
+    "programCount": 4,
+    "majorCount": 25
+  },
+  {
+    "region": "Chongqing",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "Marketing",
+          "Business Administration",
+          "Economics",
+          "Computer Science and Technology",
+          "Automation",
+          "Electrical Engineering and Automation",
+          "Internet of Things Engineering",
+          "Smart Grid Information Engineering",
+          "Mechatronic Engineering",
+          "Intelligent Manufacturing Engineering"
+        ],
+        "streams": [
+          "Business",
+          "Engineering"
+        ],
+        "intake": [
+          "March"
+        ],
+        "duration": [
+          "4 years"
+        ],
+        "language": [
+          "Chinese/English"
+        ],
+        "tuition": [
+          "15,000/year"
+        ],
+        "scholarship": [],
+        "appFee": [],
+        "notes": []
+      },
+      {
+        "degree": "Master",
+        "majors": [
+          "Management Science and Engineering",
+          "Information and Communication Engineering",
+          "Electrical Engineering",
+          "Computer Science and Technology",
+          "Network and Information Security",
+          "Mechanical Engineering",
+          "Electronic Science and Technology",
+          "Software Engineering",
+          "Circuits and Systems"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Business",
+          "Engineering"
+        ],
+        "intake": [
+          "March"
+        ],
+        "duration": [
+          "3 years"
+        ],
+        "language": [
+          "Chinese/English"
+        ],
+        "tuition": [
+          "20,000/year"
+        ],
+        "scholarship": [],
+        "appFee": [],
+        "notes": []
+      },
+      {
+        "degree": "PhD",
+        "majors": [
+          "Information and Communication Engineering",
+          "Computer Science and Technology"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Engineering"
+        ],
+        "intake": [
+          "March"
+        ],
+        "duration": [
+          "4 years"
+        ],
+        "language": [
+          "Chinese/English"
+        ],
+        "tuition": [
+          "30,000/year"
+        ],
+        "scholarship": [],
+        "appFee": [],
+        "notes": []
+      },
+      {
+        "degree": "Chinese Language",
+        "majors": [
+          "Chinese language"
+        ],
+        "streams": [
+          "Arts & Media"
+        ],
+        "intake": [
+          "March & September"
+        ],
+        "duration": [
+          "1 year"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [
+          "12,000/year"
+        ],
+        "scholarship": [],
+        "appFee": [],
+        "notes": []
+      }
+    ],
+    "programCount": 4,
+    "majorCount": 22
+  },
+  {
+    "region": "Shenzhen",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "Computer Science and Technology",
+          "Software Engineering",
+          "IOT(Internet of Things) Engineering",
+          "Data Science and Big Data Technology",
+          "Electricity Electrical Engineering and Automation",
+          "Electronic Information",
+          "Electronics Science and Technology",
+          "Communication Engineering",
+          "Opto-Electronic Information Science and Engineering",
+          "Electronics Packaging Technology",
+          "Artificial Intelligence",
+          "Machinery",
+          "Mechanical Design",
+          "Manufacturing and Automation",
+          "Industrial Design",
+          "Intelligent Manufacturing Engineering",
+          "Additive Manufacturing Engineering",
+          "Energy and Power Energy and Power Engineering",
+          "Automation",
+          "Robot Engineering",
+          "Intelligent Equipment and Systems",
+          "Civil Intelligent Construction",
+          "Engineering Eco-Engineering of Environment",
+          "Materials Smart Materials and Structures"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Business",
+          "Engineering"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "4"
+        ],
+        "language": [
+          "English"
+        ],
+        "tuition": [
+          "30,000/year"
+        ],
+        "scholarship": [],
+        "appFee": [
+          "400CNY"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "Master",
+        "majors": [
+          "Civil Engineering",
+          "Construction and Management",
+          "Materials Science and Engineering",
+          "Optoelectronic Information Science and Engineering",
+          "Materials Processing Engineering：",
+          "Electronic Packaging Architecture",
+          "Architectural History and Theory",
+          "Interior Design",
+          "Smart City Building Technology and Science",
+          "Architectural Design and Theory",
+          "Communication and Transportation Engineering",
+          "Traffic Information Engineering and Control",
+          "Transportation Planning and Management",
+          "Smart City（Transportation infrastructure intelligentization）",
+          "Environmental Science and Engineering",
+          "Food Science",
+          "Urban-Rural Planning",
+          "Landscape Architecture",
+          "Management Science and Engineering",
+          "Management Information Systems and Systems Engineering",
+          "Big Data Science and Engineering",
+          "Business Administration",
+          "Public Management",
+          "Design Digital Media Arts"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Business",
+          "Engineering",
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "2to3"
+        ],
+        "language": [
+          "English"
+        ],
+        "tuition": [
+          "35,000/year"
+        ],
+        "scholarship": [],
+        "appFee": [
+          "400CNY"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "PhD",
+        "majors": [
+          "Network Optimization and Game Theory",
+          "Radio Frequency Devices and Antennas",
+          "Wireless Localization and Navigation",
+          "Communications",
+          "Autonomous Vehicles",
+          "Mechanical",
+          "Automation",
+          "Mechanical Engineering",
+          "Gas lubrication",
+          "Magnetic bearings",
+          "Tribology",
+          "Flexible printing electronics",
+          "Biomechatronics，Human-robot interaction theory and technology，",
+          "Wearable Devices，Machine Vision",
+          "Robotics",
+          "Research interests Microscale Manufacturing and forming",
+          "Functional Structures and devices",
+          "Microscale heat transfer",
+          "Solar energy",
+          "Flexible actuator and sensor",
+          "Multiagent system",
+          "Time delay",
+          "Vibration control",
+          "Engineering 1. Distributed control and optimization"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Business",
+          "Engineering",
+          "Medical",
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "4to6"
+        ],
+        "language": [
+          "English"
+        ],
+        "tuition": [
+          "42,000/year"
+        ],
+        "scholarship": [],
+        "appFee": [
+          "400CNY"
+        ],
+        "notes": []
+      }
+    ],
+    "programCount": 3,
+    "majorCount": 72
+  },
+  {
+    "region": "Xi'an",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "Marketing",
+          "Civil Engineering",
+          "Geology",
+          "Petroleum engineering",
+          "Materials Science",
+          "Traffic Engineering",
+          "Mechanical Engineering",
+          "Practical Geology",
+          "Internet of Things Engineering",
+          "Electronic Information Engineering",
+          "International Economics and Trade",
+          "Computer Science and Technology",
+          "Road Axis and River Crossing Project"
+        ],
+        "streams": [
+          "Business",
+          "Engineering"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "4 years"
+        ],
+        "language": [
+          "Chinese/English",
+          "English"
+        ],
+        "tuition": [
+          "12000/year",
+          "16000/year"
+        ],
+        "scholarship": [
+          "A: Free of tuition and accomodation fee B: Free of tuition C: Reduce 50% of tuition D: Reduce 5000 of tuition",
+          "Half tuition scholarship+ 1500 stipend/month for 10 months"
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "Master",
+        "majors": [
+          "Mineral census and exploration",
+          "Geological engineering",
+          "Materials science",
+          "Geology of oil and gas field development",
+          "Testing technology and automation devices",
+          "Precision instruments and machinery",
+          "Civil Engineering",
+          "Business Management",
+          "Mechanical Engineering",
+          "Electric Engineering",
+          "Software Engineering",
+          "Water Engineering",
+          "Transportation Engineering",
+          "Ingegneria Telematica",
+          "Cyberspace Security",
+          "Computer Science and Technology",
+          "Environmental Science and Engineering"
+        ],
+        "streams": [
+          "Business",
+          "Engineering",
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "2 years",
+          "3 years"
+        ],
+        "language": [
+          "Chinese/English",
+          "English"
+        ],
+        "tuition": [
+          "21500/year",
+          "21000/year"
+        ],
+        "scholarship": [
+          "A: Free of tuition and accomodation fee B: Free of tuition C: Reduce 50% of tuition D: Reduce 5000 of tuition",
+          "1 Free tuition+free accommodation+2000/month stipend for 10 months 2 Free tuition+2000/month stipend for 10 months"
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "Chinese Language",
+        "majors": [
+          "Chinese language"
+        ],
+        "streams": [
+          "Arts & Media"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "1 year"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [
+          "18500/year",
+          "14000/year"
+        ],
+        "scholarship": [
+          "Monthly stipend of 1000 for 10 months",
+          "1000 stipend/month for 10 months"
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": []
+      }
+    ],
+    "programCount": 3,
+    "majorCount": 31
+  },
+  {
+    "region": "Zhejiang",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "Clinical Medicine 5 years (study with Chinese students)",
+          "Stomatology 5 years (study with Chinese students)",
+          "Chinese Medicine 6 years",
+          "Clinical Medicine 1+5years",
+          "Nursing 4years",
+          "Pharmacy 4years",
+          "Preventive Medicine 5 years"
+        ],
+        "streams": [
+          "Medical"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "4—6years"
+        ],
+        "language": [
+          "English/Chinese"
+        ],
+        "tuition": [
+          "22,000-25,000CNY/year"
+        ],
+        "scholarship": [],
+        "appFee": [
+          "600"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "Master",
+        "majors": [
+          "Basic Theory of TCM",
+          "Clinical Foundation of TCM",
+          "Science of TCM Formulas",
+          "Diagnostics of TCM",
+          "Acupuncture-Moxibustion and Tuina",
+          "Chinese Medicine（Zhejiang School）",
+          "Internal Medicine",
+          "Surgery",
+          "TCM Internal Medicine",
+          "TCM External Medicine",
+          "Clinical Integration of Chinese and Western Medicines",
+          "Obstetrics and Gynecology",
+          "Pediatrics",
+          "Dermatology and Venereology",
+          "Imaging and Nuclear Medicine",
+          "Pharmaceutics",
+          "Pharmacology",
+          "Chinese Pharmacy",
+          "Integration of Chinese and Western Preventive Medicines",
+          "Public Health",
+          "Nursing"
+        ],
+        "streams": [
+          "Medical",
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "3 years"
+        ],
+        "language": [
+          "Chinese/English"
+        ],
+        "tuition": [
+          "32,000-42,000CNY/year"
+        ],
+        "scholarship": [],
+        "appFee": [
+          "600"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "PhD",
+        "majors": [
+          "Traditional Chinese Medicine",
+          "Integration of Chinese and Western Medicines",
+          "Chinese Pharmacy"
+        ],
+        "streams": [
+          "Medical"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "4-6 years"
+        ],
+        "language": [
+          "Chinese/English"
+        ],
+        "tuition": [
+          "32,000-42,000CNY/year"
+        ],
+        "scholarship": [],
+        "appFee": [
+          "600"
+        ],
+        "notes": []
+      }
+    ],
+    "programCount": 3,
+    "majorCount": 31
+  },
+  {
+    "region": "Chengdu",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "Atmospheric science",
+          "Environment engineering",
+          "Environmental science",
+          "Robot engineering",
+          "Automation",
+          "Mechatronic engineering",
+          "Communication engineering",
+          "Computer Science and Technology",
+          "Artificial intelligence",
+          "10 intelligent Science and Technology",
+          "Software engineering",
+          "Accounting",
+          "Marketing"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Business",
+          "Engineering",
+          "Science"
+        ],
+        "intake": [
+          "March & September"
+        ],
+        "duration": [
+          "4 years"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [
+          "12,000/year"
+        ],
+        "scholarship": [
+          "Government International Student Scholarship: 20,000/year \"Belt and Road\" International Student Government Scholarship: 20,000/year"
+        ],
+        "appFee": [],
+        "notes": []
+      },
+      {
+        "degree": "Master",
+        "majors": [
+          "Atmospheric science",
+          "Environment engineering",
+          "Environmental science",
+          "Signal and information processing",
+          "Agricultural Engineering and informatization",
+          "Agricultural management",
+          "Management Science and Engineering",
+          "Computer Science and Technology",
+          "Statistics",
+          "Chinese international teaching",
+          "Software engineering",
+          "Accounting",
+          "Marketing"
+        ],
+        "streams": [
+          "Business",
+          "Engineering",
+          "Science"
+        ],
+        "intake": [
+          "March & September"
+        ],
+        "duration": [
+          "3 years"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [
+          "18,000/year"
+        ],
+        "scholarship": [
+          "Government International Student Scholarship: 25,000/year \"Belt and Road\" International Student Government Scholarship: 25,000/year"
+        ],
+        "appFee": [],
+        "notes": []
+      },
+      {
+        "degree": "Chinese Language",
+        "majors": [
+          "Chinese language"
+        ],
+        "streams": [
+          "Arts & Media"
+        ],
+        "intake": [
+          "March & September"
+        ],
+        "duration": [
+          "1 year"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [
+          "12,000/year"
+        ],
+        "scholarship": [
+          "Government International Student Scholarship: 10,000/year \"Belt and Road\" International Student Government Scholarship: 1,000/month, not beyond 10,000"
+        ],
+        "appFee": [],
+        "notes": []
+      }
+    ],
+    "programCount": 3,
+    "majorCount": 27
+  },
+  {
+    "region": "Liaoning",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "Software Engineering",
+          "Electrical Engineering and Automation",
+          "Business Administration",
+          "Tourism Management"
+        ],
+        "streams": [
+          "Business",
+          "Engineering"
+        ],
+        "intake": [
+          "March & September"
+        ],
+        "duration": [
+          "4"
+        ],
+        "language": [
+          "Chinese/English"
+        ],
+        "tuition": [
+          "16000CNY/year"
+        ],
+        "scholarship": [
+          "10000 (complete one year academic year of study)"
+        ],
+        "appFee": [
+          "\\"
+        ],
+        "notes": [
+          "major with * provide English courses"
+        ]
+      },
+      {
+        "degree": "Master",
+        "majors": [
+          "Software engineering",
+          "Business Administration",
+          "Tourism management",
+          "International education in Chinese",
+          "Economics",
+          "Applied Chemics",
+          "Accounting",
+          "Finance"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Business",
+          "Engineering"
+        ],
+        "intake": [
+          "March & September"
+        ],
+        "duration": [
+          "3"
+        ],
+        "language": [
+          "Chinese/English"
+        ],
+        "tuition": [
+          "16000CNY/year"
+        ],
+        "scholarship": [
+          "10000 (complete one year academic year of study)"
+        ],
+        "appFee": [
+          "\\"
+        ],
+        "notes": [
+          "major with * provide English courses"
+        ]
+      },
+      {
+        "degree": "Chinese Language",
+        "majors": [
+          "Chinese language"
+        ],
+        "streams": [
+          "Arts & Media"
+        ],
+        "intake": [
+          "March & September"
+        ],
+        "duration": [
+          "1 year"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [
+          "10,000/year"
+        ],
+        "scholarship": [],
+        "appFee": [],
+        "notes": []
+      }
+    ],
+    "programCount": 3,
+    "majorCount": 13
+  },
+  {
+    "region": "Guangzhou",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "Biomedical Engineering",
+          "Computer science and technology",
+          "International Economics and Trade",
+          "Environmental Engineering",
+          "Microelectronics Science and Engineering"
+        ],
+        "streams": [
+          "Business",
+          "Engineering",
+          "Medical"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "\\"
+        ],
+        "language": [
+          "English"
+        ],
+        "tuition": [
+          "26000/year"
+        ],
+        "scholarship": [
+          "A: Free tuition B: Free half tuition C: Free half tuition（Only the first two years）"
+        ],
+        "appFee": [
+          "450"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "Master",
+        "majors": [
+          "Business management",
+          "Public management",
+          "Software engineering",
+          "Information and communication",
+          "Electrical and computer engineering",
+          "Engineeringfood and scientific engineering"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Business",
+          "Engineering"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "\\"
+        ],
+        "language": [
+          "English"
+        ],
+        "tuition": [
+          "32,000 44,500(MBA)"
+        ],
+        "scholarship": [
+          "A: Free tuition B: Free half tuition C: Free half tuition（Only the first two years）"
+        ],
+        "appFee": [
+          "450"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "Chinese Language",
+        "majors": [
+          "Chinese language"
+        ],
+        "streams": [
+          "Arts & Media"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "1 year",
+          "\\"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [
+          "\\",
+          "16200/year"
+        ],
+        "scholarship": [
+          "School scholarship：Free tuition, free accommodation（based on students' grades of high school）"
+        ],
+        "appFee": [
+          "450"
+        ],
+        "notes": [
+          "Documents：\n1.Application Form \n2.Passport \n3.Photo \n4.Graduation Certificate \n5.Transcript \n6.Physical Examination \n7.No criminal certificate\nInterview is necessary\nNumber：10"
+        ]
+      }
+    ],
+    "programCount": 3,
+    "majorCount": 12
+  },
+  {
+    "region": "Xuzhou",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "Software Engineering",
+          "Marketing",
+          "Mechanical Design and Manufacturing and Automation",
+          "Electrical Engineering and Automation",
+          "International Economy and Trade"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Business",
+          "Engineering"
+        ],
+        "intake": [
+          "March & September"
+        ],
+        "duration": [
+          "March：0.5+4 years September：4 years"
+        ],
+        "language": [
+          "English"
+        ],
+        "tuition": [
+          "14000/year"
+        ],
+        "scholarship": [
+          "1 Free tuition 2 Half free tuition"
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "Master",
+        "majors": [
+          "Management",
+          "International Trade",
+          "Mechanical Engineering"
+        ],
+        "streams": [
+          "Business",
+          "Engineering"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "2 years"
+        ],
+        "language": [
+          "English"
+        ],
+        "tuition": [
+          "16000/year"
+        ],
+        "scholarship": [
+          "1 Free tuition 2 Half free tuition"
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "Chinese Language",
+        "majors": [
+          "Chinese language"
+        ],
+        "streams": [
+          "Arts & Media"
+        ],
+        "intake": [
+          "March & September"
+        ],
+        "duration": [
+          "March：one semester September：one year"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [
+          "6250/semester"
+        ],
+        "scholarship": [],
+        "appFee": [
+          "400"
+        ],
+        "notes": []
+      }
+    ],
+    "programCount": 3,
+    "majorCount": 9
+  },
+  {
+    "region": "Nanchang",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "Computer Science and Technology",
+          "Tourism Management",
+          "International Economics and Trade"
+        ],
+        "streams": [
+          "Business",
+          "Engineering"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "4 years"
+        ],
+        "language": [
+          "Chinese/English"
+        ],
+        "tuition": [
+          "BRE price：7000 (orginal price：20000)"
+        ],
+        "scholarship": [
+          "scholarship 25000 (scholarship will be send later after registraion)"
+        ],
+        "appFee": [
+          "500"
+        ],
+        "notes": [
+          "Scholarship Coverage 10%"
+        ]
+      },
+      {
+        "degree": "Master",
+        "majors": [
+          "International business",
+          "Finance",
+          "Public administration",
+          "Accounting",
+          "Statistics"
+        ],
+        "streams": [
+          "Business",
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "2 years"
+        ],
+        "language": [
+          "Chinese/English"
+        ],
+        "tuition": [
+          "BRE price：8000 (orginal price：25000)"
+        ],
+        "scholarship": [
+          "scholarship 25000 (scholarship will be send later after registraion)"
+        ],
+        "appFee": [
+          "500"
+        ],
+        "notes": [
+          "Scholarship Coverage 20%"
+        ]
+      },
+      {
+        "degree": "Chinese Language",
+        "majors": [
+          "Chinese language"
+        ],
+        "streams": [
+          "Arts & Media"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "1 year"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [
+          "BRE price：10000 (orginal price：16000)"
+        ],
+        "scholarship": [],
+        "appFee": [
+          "500"
+        ],
+        "notes": []
+      }
+    ],
+    "programCount": 3,
+    "majorCount": 9
+  },
+  {
+    "region": "Zhenjiang",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "Accounting",
+          "Business Administration",
+          "Corporate Finance",
+          "E-commerce",
+          "International Economics and Trade",
+          "Mechanical Design",
+          "Manufacturing and Automation",
+          "Energy and Power Engineering",
+          "Materials Science and Engineering",
+          "Chemical Engineering and Technology",
+          "Food Science and Engineering",
+          "Pharmacy",
+          "Computer Science and Technology",
+          "Civil Engineering",
+          "MBBS"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Business",
+          "Engineering",
+          "Medical",
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "4 years"
+        ],
+        "language": [
+          "Chinese/English"
+        ],
+        "tuition": [
+          "18000-20000/year"
+        ],
+        "scholarship": [
+          "10000 （scholarship will be send after registration)"
+        ],
+        "appFee": [
+          "200"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "Master",
+        "majors": [
+          "Accounting",
+          "Applied Economic",
+          "Business Administration",
+          "Management Science and Engineering",
+          "Public Administration",
+          "Statistics",
+          "Mechanical Engineering",
+          "Electronic Science and Engineering",
+          "Biological Medical Engineering",
+          "Chemical Engineering and Technology",
+          "Pharmacy and Medicine",
+          "Computer Science and Technology",
+          "Civil Engineering",
+          "Foreigner Language and Literature",
+          "Chinese International Education",
+          "Pedagogy"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Business",
+          "Engineering",
+          "Medical",
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "3 years"
+        ],
+        "language": [
+          "Chinese/English"
+        ],
+        "tuition": [
+          "22000-24000/year"
+        ],
+        "scholarship": [
+          "20000/year（tuition reduced directly by scholarship)"
+        ],
+        "appFee": [
+          "200"
+        ],
+        "notes": []
+      }
+    ],
+    "programCount": 2,
+    "majorCount": 31
+  },
+  {
+    "region": "Shijiazhuang",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "Civil Engineering",
+          "International economy and trade",
+          "Chinese international education",
+          "MBBS"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Business",
+          "Engineering",
+          "Medical"
+        ],
+        "intake": [
+          "March & September",
+          "September"
+        ],
+        "duration": [
+          "4 years",
+          "6 years"
+        ],
+        "language": [
+          "Chinese/English",
+          "English"
+        ],
+        "tuition": [
+          "14000-16000/year",
+          "36000/year"
+        ],
+        "scholarship": [
+          "8,000 - 14,000 (scholarship will be send later after registraion)",
+          "A：36000 B：18000 C：5000"
+        ],
+        "appFee": [
+          "500"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "Master",
+        "majors": [
+          "MBA(2 years)",
+          "Applied computer science",
+          "Environmental engineering"
+        ],
+        "streams": [
+          "Business",
+          "Engineering"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "3 years"
+        ],
+        "language": [
+          "Chinese/English"
+        ],
+        "tuition": [
+          "MBA：18000/year Science：20000/year"
+        ],
+        "scholarship": [
+          "8,000 - 20,000 (scholarship will be send later after registraion)"
+        ],
+        "appFee": [
+          "500"
+        ],
+        "notes": []
+      }
+    ],
+    "programCount": 2,
+    "majorCount": 7
+  },
+  {
+    "region": "Taian",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "Clinical medicine",
+          "Pharmacy",
+          "Nursing",
+          "Stomatology",
+          "Medical Imaging"
+        ],
+        "streams": [
+          "Medical"
+        ],
+        "intake": [
+          "March & September"
+        ],
+        "duration": [
+          "1 year Chinese language + 5 years",
+          "4 years"
+        ],
+        "language": [
+          "Chinese",
+          "English"
+        ],
+        "tuition": [
+          "first year：12000/year  next years：25000/year",
+          "Stomatology:25000/year Others:15000/year"
+        ],
+        "scholarship": [
+          "Stomatology:First year no scholarship. Following years will be 15000/year Others:First year: 15000. Fllowing years will be reviewed by score."
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": [
+          "If you are pre-admitted, you need to pay a 4400 yuan deposit"
+        ]
+      },
+      {
+        "degree": "Chinese Language",
+        "majors": [
+          "Chinese language"
+        ],
+        "streams": [
+          "Arts & Media"
+        ],
+        "intake": [
+          "March & September"
+        ],
+        "duration": [
+          "one semester"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [
+          "6000"
+        ],
+        "scholarship": [],
+        "appFee": [
+          "400"
+        ],
+        "notes": [
+          "If you are pre-admitted, you need to pay a 4400 yuan deposit"
+        ]
+      }
+    ],
+    "programCount": 2,
+    "majorCount": 6
+  },
+  {
+    "region": "Lishui",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "Nursing (30 seats)",
+          "Chemistry or Biology grade≥C",
+          "International trade (30 seats)",
+          "Computer Science and Technology (30 seats)",
+          "Mathematics or Physics grade ≥C"
+        ],
+        "streams": [
+          "Business",
+          "Engineering",
+          "Medical",
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "4 years"
+        ],
+        "language": [
+          "Chinese/English"
+        ],
+        "tuition": [
+          "1.Original cost：18,000 /year 2.Now 9,000 /year（on campus） 3.3,000 for online education during the epidemic period；after coming to China, students need to pay the rest 6,000 yuan"
+        ],
+        "scholarship": [
+          "1、9,000 / year（granted by school） 2、20,000 / year（granted by government，GPA ≥ 80% ） （Tuition fee reduced directly）"
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": [
+          "Accommodation deposit 1000 , transfer students are acceptable"
+        ]
+      },
+      {
+        "degree": "Chinese Language",
+        "majors": [
+          "Chinese language"
+        ],
+        "streams": [
+          "Arts & Media"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "1 year"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [
+          "1.Original cost：18,000 /year 2.Now 9,000 /year（on campus） 3.3,000 for online education during the epidemic period；after coming to China, students need to pay the rest 6,000 yuan"
+        ],
+        "scholarship": [
+          "9000 /year（Tuition fee reduced directly）"
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": [
+          "Accommodation deposit 1000 , transfer students are acceptable"
+        ]
+      }
+    ],
+    "programCount": 2,
+    "majorCount": 6
+  },
+  {
+    "region": "Yichun",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "Economics",
+          "Business Administration",
+          "Human Resource Management",
+          "Chinese Language and Literature"
+        ],
+        "streams": [
+          "Arts & Media",
+          "Business"
+        ],
+        "intake": [
+          "March & September"
+        ],
+        "duration": [
+          "1 year Chinese language + 4 years major study"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [
+          "12000~15000/year"
+        ],
+        "scholarship": [
+          "Free half tuition"
+        ],
+        "appFee": [
+          "200"
+        ],
+        "notes": [
+          "Scholarship Coverage 80%"
+        ]
+      },
+      {
+        "degree": "Master",
+        "majors": [
+          "Pharmacy"
+        ],
+        "streams": [
+          "Medical"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "3 years"
+        ],
+        "language": [
+          "Chinese/English"
+        ],
+        "tuition": [
+          "18000/year"
+        ],
+        "scholarship": [
+          "scholarship 25000 (scholarship will be send later)"
+        ],
+        "appFee": [
+          "200"
+        ],
+        "notes": [
+          "Only 2 seats"
+        ]
+      }
+    ],
+    "programCount": 2,
+    "majorCount": 5
+  },
+  {
+    "region": "Jingzhou",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "International Economics and Trade",
+          "Civil Engineering (not applicable to provincial awards)",
+          "Clinical Medicine"
+        ],
+        "streams": [
+          "Business",
+          "Engineering",
+          "Medical"
+        ],
+        "intake": [
+          "March"
+        ],
+        "duration": [
+          "\\"
+        ],
+        "language": [
+          "Chinese",
+          "English"
+        ],
+        "tuition": [
+          "20000/year"
+        ],
+        "scholarship": [
+          "Hubei Provincial Government Scholarship: Free tuition (Tuition fee under the provincial government scholarship is 10,000/year)"
+        ],
+        "appFee": [
+          "\\"
+        ],
+        "notes": []
+      },
+      {
+        "degree": "Chinese Language",
+        "majors": [
+          "Chinese language"
+        ],
+        "streams": [
+          "Arts & Media"
+        ],
+        "intake": [
+          "March"
+        ],
+        "duration": [
+          "\\"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [
+          "\\"
+        ],
+        "scholarship": [],
+        "appFee": [
+          "\\"
+        ],
+        "notes": []
+      }
+    ],
+    "programCount": 2,
+    "majorCount": 4
+  },
+  {
+    "region": "Taizhou",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Vocational College",
+        "majors": [
+          "E-commerce",
+          "Computer application technology",
+          "Aquaculture technology",
+          "Biopharmaceutical technology",
+          "Horticultural technology",
+          "Animal medicine",
+          "Animal husbandry and veterinary medicine"
+        ],
+        "streams": [
+          "Business",
+          "Medical",
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "3 years"
+        ],
+        "language": [
+          "English"
+        ],
+        "tuition": [
+          "2200-5300/YEAR"
+        ],
+        "scholarship": [
+          "1.校长奖学金奖学金（全奖）：金额=学费+住宿费; 2.学历生优秀学生奖学金; 3.学历生“留学江苏”省政府奖学金"
+        ],
+        "appFee": [],
+        "notes": []
+      }
+    ],
+    "programCount": 1,
+    "majorCount": 7
+  },
+  {
+    "region": "Hefei",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Bachelor",
+        "majors": [
+          "International Business and trade",
+          "Food Science and Technology",
+          "Animal Science",
+          "Agronomy"
+        ],
+        "streams": [
+          "Business",
+          "Science"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "1 year Chinese language + 4 years major study"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [
+          "16000/year"
+        ],
+        "scholarship": [
+          "20000/year （scholarship will be send after registration)"
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": []
+      }
+    ],
+    "programCount": 1,
+    "majorCount": 4
+  },
+  {
+    "region": "Nantong",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Vocational College",
+        "majors": [
+          "Financial Engineering",
+          "Internet of Things",
+          "Environmental Engineering",
+          "Mechanical Manufacturing"
+        ],
+        "streams": [
+          "Engineering"
+        ],
+        "intake": [
+          "March & September"
+        ],
+        "duration": [
+          "3 YEAR"
+        ],
+        "language": [
+          "English"
+        ],
+        "tuition": [
+          "5300/YEAR"
+        ],
+        "scholarship": [
+          "在校表现正常，通过评审，学费全退"
+        ],
+        "appFee": [],
+        "notes": []
+      }
+    ],
+    "programCount": 1,
+    "majorCount": 4
+  },
+  {
+    "region": "Zhuhai",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Master",
+        "majors": [
+          "Business Administration",
+          "Public Administration"
+        ],
+        "streams": [
+          "Business"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "2years"
+        ],
+        "language": [
+          "English（2 years）"
+        ],
+        "tuition": [
+          "30,000/ Year"
+        ],
+        "scholarship": [
+          "A：Free tuition, free accommodation fee, free medical examination fee, monthly stipend 2,000 B：Free tuition, free medical examination fee, monthly stipend 1,000"
+        ],
+        "appFee": [
+          "600"
+        ],
+        "notes": [
+          "1. Better have one-year work experience \n2. Proficient in English"
+        ]
+      }
+    ],
+    "programCount": 1,
+    "majorCount": 2
+  },
+  {
+    "region": "Xiangtan",
+    "country": "China",
+    "programs": [
+      {
+        "degree": "Chinese Language",
+        "majors": [
+          "Chinese language"
+        ],
+        "streams": [
+          "Arts & Media"
+        ],
+        "intake": [
+          "September"
+        ],
+        "duration": [
+          "1＋4"
+        ],
+        "language": [
+          "Chinese"
+        ],
+        "tuition": [
+          "15000/Year or17000/Year (depends on your major)"
+        ],
+        "scholarship": [
+          "1.学费15000 元/年或17000元/年(视专业而定) 2.住宿费 5000 元/年 3.生活补贴费 6000-10000元/年(视在校成绩及面试结果而定)"
+        ],
+        "appFee": [
+          "400"
+        ],
+        "notes": []
+      }
+    ],
+    "programCount": 1,
+    "majorCount": 1
+  }
+]
