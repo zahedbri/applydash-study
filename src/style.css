@@ -302,3 +302,49 @@ html:has(#app > .dark) body{background-color:#171019;
 .dark .pill.hot{background:var(--grad-btn);color:#fff;border-color:transparent}
 .dark .pill.sun{background:linear-gradient(135deg,#4a3d1a,#6b5a1f);color:#ffe3a1}
 .dark .story-circle{background:linear-gradient(#2b1f2a,#2b1f2a) padding-box,conic-gradient(from 210deg,#e94f3d,#ffb020,#5b34b8,#1f8a5b,#e94f3d) border-box}
+
+/* --- Real photos --- */
+/* Hero: Shanghai skyline photo with a dark gradient overlay for readable text */
+.hero-photo{background:#241026}
+.hero-photo::before,.hero-photo::after{display:none}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;z-index:0}
+.hero-overlay{position:absolute;inset:0;z-index:0;
+  background:
+    linear-gradient(180deg,rgba(20,8,24,.62) 0%,rgba(20,8,24,.42) 45%,rgba(20,8,24,.74) 100%),
+    linear-gradient(120deg,rgba(233,79,61,.32) 0%,rgba(255,176,32,.12) 60%,rgba(20,8,24,.10) 100%)}
+.hero-photo h1{color:#fff}
+.hero-photo h1 em{background:linear-gradient(92deg,#ffd166,#ff8a5c);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.hero-photo p{color:rgba(255,255,255,.93)}
+.hero-photo .fine{color:rgba(255,255,255,.88)}
+.hero-photo .fine b{color:#ffd166}
+
+/* Popular streams — compact image cards that set the stream filter */
+.streams-title{margin:20px 0 8px;font-weight:800;font-size:14px;color:rgba(255,255,255,.92)}
+.streams{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.stream-card{position:relative;border:0;padding:0;border-radius:16px;overflow:hidden;aspect-ratio:16/10;text-align:left;box-shadow:0 10px 24px rgba(20,8,24,.35);transition:transform .2s ease,box-shadow .2s ease}
+.stream-card:hover{transform:translateY(-3px);box-shadow:0 16px 32px rgba(20,8,24,.45)}
+.stream-card img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+.stream-card:hover img{transform:scale(1.06)}
+.stream-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 52%,rgba(20,8,24,.5) 100%)}
+.stream-label{position:absolute;left:10px;bottom:10px;z-index:1;background:rgba(20,8,24,.68);color:#fff;font-weight:800;font-size:14px;padding:5px 12px;border-radius:999px;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+
+/* Country cards — photo header with a plain caption naming what it shows */
+.country-photo{display:block;margin:-16px -16px 12px}
+.country-photo img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:20px 20px 0 0}
+.country-caption{display:block;font-size:11px;font-weight:700;color:var(--muted);padding:6px 2px 0;text-align:left}
+
+/* Matcher banner — students photo with a "Find your match" caption */
+.match-banner{margin:30px auto 0;position:relative}
+.match-banner img{display:block;width:100%;aspect-ratio:21/9;object-fit:cover;border-radius:22px;box-shadow:var(--shadow-md)}
+.match-banner figcaption{position:absolute;left:22px;bottom:16px;background:rgba(20,8,24,.68);color:#fff;font-weight:800;font-size:16px;padding:8px 16px;border-radius:999px;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+
+/* Counselling — compact grid of five small cards */
+.counsel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.counsel-card{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:8px;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.counsel-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:#ffc9bd}
+.counsel-card .counsel-icon{font-size:26px}
+.counsel-card b{font-size:15px}
+.counsel-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.55;flex:1}
+.counsel-card .btn{align-self:flex-start}
+#counselling h2::after{background:linear-gradient(90deg,#5b34b8,#e94f3d)}
+@media(max-width:640px){.match-banner img{aspect-ratio:16/9}.match-banner figcaption{font-size:14px;left:14px;bottom:12px}.streams{gap:8px}.stream-label{font-size:12px;padding:4px 9px;left:7px;bottom:7px}}

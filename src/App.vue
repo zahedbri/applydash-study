@@ -15,7 +15,9 @@
     </header>
 
     <!-- HERO + SEARCH -->
-    <section class="hero">
+    <section class="hero hero-photo">
+      <img class="hero-img" src="/images/hero-shanghai.jpg" alt="Shanghai skyline at dusk with the Oriental Pearl Tower" width="1200" height="800" fetchpriority="high" />
+      <div class="hero-overlay" aria-hidden="true"></div>
       <div class="wrap">
         <div class="pill-row">
           <span class="pill hot">🇨🇳 China — our main focus</span>
@@ -52,6 +54,14 @@
           </div>
         </div>
 
+        <p class="streams-title">Popular streams — tap one to filter programmes</p>
+        <div class="streams">
+          <button class="stream-card" v-for="s in streams" :key="s.name" @click="pickStream(s.name)">
+            <img :src="s.photo" :alt="s.alt" loading="lazy" width="1200" height="800" />
+            <span class="stream-label">{{ s.name }}</span>
+          </button>
+        </div>
+
         <p class="fine" style="margin-top:14px">⏳ Next intake: <b>{{ nextIntake.label }}</b> — {{ nextIntake.days }} days to go.</p>
       </div>
     </section>
@@ -62,6 +72,10 @@
       <p class="sub">China is featured — it has live programmes, scholarships and fully funded places right now. Malaysia offers Foundation, Diploma, Bachelor, Masters and PhD levels. Singapore and UAE are coming soon, and India has a contact form so you can tell us your interested programmes.</p>
       <div class="countries">
         <button v-for="c in countries" :key="c.name" class="country" :class="{on: country===c.name}" @click="pickCountry(c)">
+          <span class="country-photo" v-if="c.photo">
+            <img :src="c.photo" :alt="c.caption" loading="lazy" width="1200" height="800" />
+            <span class="country-caption">{{ c.caption }}</span>
+          </span>
           <span class="flag">{{ c.flag }}</span>
           <b>{{ c.name }}</b>
           <small>{{ c.note }}</small>
@@ -215,6 +229,10 @@
     </section>
 
     <!-- MATCHER -->
+    <figure class="match-banner wrap">
+      <img src="/images/students-laptops.jpg" alt="Three students laughing together with laptops" loading="lazy" width="1200" height="800" />
+      <figcaption>Find your match</figcaption>
+    </figure>
     <section class="section wrap" id="matcher">
       <h2>🎯 Scholarship &amp; Eligibility Matcher</h2>
       <p class="sub">Answer 5 quick questions and get your best matches from our sheet — in about 60 seconds.</p>
@@ -230,6 +248,17 @@
       <div class="enquiry" style="margin:0">
         <CostCalculator />
       </div>
+    </section>
+
+    <!-- COUNSELLING -->
+    <section class="section wrap" id="counselling">
+      <figure class="match-banner" style="margin:0 0 18px">
+        <img src="/images/students-laptops.jpg" alt="Three students talking together with laptops" loading="lazy" width="1200" height="800" />
+        <figcaption>Talk to a counsellor</figcaption>
+      </figure>
+      <h2>💬 Counselling for students</h2>
+      <p class="sub">Not sure where to start? Talk it through with a counsellor.</p>
+      <Counselling />
     </section>
 
     <!-- ONE-STOP STUDENT SERVICES — compact strip -->
@@ -304,16 +333,23 @@ import programs from './data/programs.json'
 import Chatbot from './components/Chatbot.vue'
 import Matcher from './components/Matcher.vue'
 import CostCalculator from './components/CostCalculator.vue'
+import Counselling from './components/Counselling.vue'
 import Services from './components/Services.vue'
 import { structuredBody, mailtoLink, loadVisitor, saveVisitor } from './utils/enquiry.js'
 
 const countries = [
-  { name: 'China', flag: '🇨🇳', note: 'Bachelor to PhD · Scholarships & fully funded · Mar & Sep' },
-  { name: 'Malaysia', flag: '🇲🇾', note: 'Foundation · Diploma · Bachelor · Masters · PhD' },
-  { name: 'Singapore', flag: '🇸🇬', note: 'Coming Soon' },
-  { name: 'UAE', flag: '🇦🇪', note: 'Coming Soon' },
-  { name: 'India', flag: '🇮🇳', note: 'Let us know your interested programmes' },
+  { name: 'China', flag: '🇨🇳', note: 'Bachelor to PhD · Scholarships & fully funded · Mar & Sep', photo: '/images/great-wall.jpg', caption: 'The Great Wall of China' },
+  { name: 'Malaysia', flag: '🇲🇾', note: 'Foundation · Diploma · Bachelor · Masters · PhD', photo: '/images/students-laptops.jpg', caption: 'Students working together on laptops' },
+  { name: 'Singapore', flag: '🇸🇬', note: 'Coming Soon', photo: '/images/graduates-singapore.jpg', caption: 'Graduation day in Singapore' },
+  { name: 'UAE', flag: '🇦🇪', note: 'Coming Soon', photo: '/images/library-students.jpg', caption: 'Students studying together in a library' },
+  { name: 'India', flag: '🇮🇳', note: 'Let us know your interested programmes', photo: '', caption: '' },
 ]
+const streams = [
+  { name: 'Medical', photo: '/images/doctor.jpg', alt: 'A doctor in a white coat with a stethoscope' },
+  { name: 'Engineering', photo: '/images/engineer.jpg', alt: 'A woman engineer working on a laptop in a workshop' },
+  { name: 'Business', photo: '/images/businessman.jpg', alt: 'A businessman in a suit' },
+]
+function pickStream(name){ stream.value = name; scrollToResults() }
 const otherCountries = [
   { name: 'Malaysia', flag: '🇲🇾', streams: 'Foundation, Diploma, Bachelor, Masters & PhD' },
   { name: 'Singapore', flag: '🇸🇬', streams: 'Coming Soon' },
